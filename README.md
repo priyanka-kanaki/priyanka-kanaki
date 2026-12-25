@@ -116,7 +116,6 @@ OOP | Collections | Exception Handling | Data Structures | SDLC | STLC | Agile
 </p>
 
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanka-kanaki&layout=compact&theme=tokyonight)
 
 ---
 
